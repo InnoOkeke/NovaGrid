@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="KINETRA ENERGY SOLUTIONS LIMITED Investor and Partner Pitch Deck Cover">
+  <title>KINETRA ENERGY SOLUTIONS LIMITED — Pitch Deck Cover (16:9)</title>
+  <!-- Flat Deep Navy fill (Zero gradients) -->
+  <rect x="0" y="0" width="1920" height="1080" fill="#092B55" />
+
+  <!-- Subtle architectural sun-grid watermark on right -->
+  <g transform="translate(1140, 120) scale(13)" opacity="0.06">
+    <g stroke="#FFB800" stroke-width="1.6" stroke-linecap="round">
+      <line x1="22.67" y1="14" x2="22.67" y2="7" />
+      <line x1="32" y1="14" x2="32" y2="5" />
+      <line x1="41.33" y1="14" x2="41.33" y2="7" />
+      <line x1="22.67" y1="50" x2="22.67" y2="57" />
+      <line x1="32" y1="50" x2="32" y2="59" />
+      <line x1="41.33" y1="50" x2="41.33" y2="57" />
+      <line x1="14" y1="22.67" x2="7" y2="22.67" />
+      <line x1="14" y1="32" x2="5" y2="32" />
+      <line x1="14" y1="41.33" x2="7" y2="41.33" />
+      <line x1="50" y1="22.67" x2="57" y2="22.67" />
+      <line x1="50" y1="32" x2="59" y2="32" />
+      <line x1="50" y1="41.33" x2="57" y2="41.33" />
+    </g>
+    <g stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="18" y="18" width="28" height="28" rx="3" />
+      <line x1="27.33" y1="18" x2="27.33" y2="46" />
+      <line x1="36.67" y1="18" x2="36.67" y2="46" />
+      <line x1="18" y1="27.33" x2="46" y2="27.33" />
+      <line x1="18" y1="36.67" x2="46" y2="36.67" />
+    </g>
+  </g>
+
+  <!-- Top-left reversed logo lockup -->
+  <g transform="translate(120, 96)">
+    <g transform="scale(1.15)">
+      <g stroke="#FFB800" stroke-width="2.4" stroke-linecap="round">
+        <line x1="22.67" y1="14" x2="22.67" y2="7" />
+        <line x1="32" y1="14" x2="32" y2="5" />
+        <line x1="41.33" y1="14" x2="41.33" y2="7" />
+        <line x1="22.67" y1="50" x2="22.67" y2="57" />
+        <line x1="32" y1="50" x2="32" y2="59" />
+        <line x1="41.33" y1="50" x2="41.33" y2="57" />
+        <line x1="14" y1="22.67" x2="7" y2="22.67" />
+        <line x1="14" y1="32" x2="5" y2="32" />
+        <line x1="14" y1="41.33" x2="7" y2="41.33" />
+        <line x1="50" y1="22.67" x2="57" y2="22.67" />
+        <line x1="50" y1="32" x2="59" y2="32" />
+        <line x1="50" y1="41.33" x2="57" y2="41.33" />
+        <line x1="15.5" y1="15.5" x2="11.5" y2="11.5" />
+        <line x1="48.5" y1="15.5" x2="52.5" y2="11.5" />
+        <line x1="15.5" y1="48.5" x2="11.5" y2="52.5" />
+        <line x1="48.5" y1="48.5" x2="52.5" y2="52.5" />
+      </g>
+      <g stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <rect x="18" y="18" width="28" height="28" rx="3" />
+        <line x1="27.33" y1="18" x2="27.33" y2="46" />
+        <line x1="36.67" y1="18" x2="36.67" y2="46" />
+        <line x1="18" y1="27.33" x2="46" y2="27.33" />
+        <line x1="18" y1="36.67" x2="46" y2="36.67" />
+      </g>
+      <rect x="29.5" y="29.5" width="5" height="5" rx="1" fill="#FFB800" />
+    </g>
+    <text x="94" y="40" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="6">KINETRA</text>
+    <text x="95" y="62" fill="#FFB800" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="3.2">ENERGY SOLUTIONS LIMITED</text>
+  </g>
+
+  <rect x="1480" y="108" width="320" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18" />
+  <text x="1640" y="137" text-anchor="middle" fill="#FFB800" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1.6">INFRASTRUCTURE OVERVIEW</text>
+
+  <rect x="120" y="388" width="108" height="6" rx="3" fill="#FFB800" />
+  <text x="120" y="486" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-1.5">Powering Communities.</text>
+  <text x="120" y="586" fill="#FFB800" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-1.5">Creating Opportunities.</text>
+
+  <text x="120" y="676" fill="#DCE3EE" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="400">KINETRA ENERGY SOLUTIONS LIMITED &#183; Nigeria</text>
+
+  <line x1="120" y1="900" x2="1800" y2="900" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" />
+  <text x="120" y="958" fill="#FFB800" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2">SOLAR MINI-GRIDS  &#183;  BATTERY STORAGE  &#183;  PRODUCTIVE AGRICULTURE  &#183;  SMART METERING</text>
+  <text x="1800" y="958" text-anchor="end" fill="#DCE3EE" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18">[Presentation Date]</text>
+</svg>

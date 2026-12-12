@@ -1,0 +1,141 @@
+{
+  "brand": {
+    "name": "KINETRA",
+    "legalName": "KINETRA ENERGY SOLUTIONS LIMITED",
+    "positioning": "Powering Communities. Creating Opportunities.",
+    "emblemConcept": "Radiating 3x3 geometric sun-grid matrix with 12 cardinal and 4 corner rays",
+    "activeBaselineDirection": "sovereign-solar",
+    "status": "brand-system-ready"
+  },
+  "typography": {
+    "display": ["Plus Jakarta Sans", "Manrope", "Inter", "system-ui", "sans-serif"],
+    "body": ["Inter", "system-ui", "-apple-system", "sans-serif"],
+    "scale": {
+      "hero": "clamp(2.25rem, 5vw, 4.25rem)",
+      "h2": "clamp(1.75rem, 3vw, 2.75rem)",
+      "h3": "1.25rem",
+      "body": "1rem",
+      "small": "0.875rem",
+      "caption": "0.75rem"
+    }
+  },
+  "layoutTokens": {
+    "colorRatio": {
+      "neutralCanvasPercent": 60,
+      "primaryAuthorityPercent": 30,
+      "solarAccentPercent": 10
+    },
+    "radii": {
+      "card": "16px",
+      "button": "12px",
+      "badge": "9999px",
+      "input": "10px"
+    },
+    "sectionPaddingY": {
+      "desktop": "96px",
+      "mobile": "64px"
+    }
+  },
+  "palettes": [
+    {
+      "id": "sovereign-solar",
+      "number": "01",
+      "name": "Sovereign Solar",
+      "tag": "Original Baseline",
+      "positioning": "Institutional authority, clarity, trust, and sunlight warmth — classic international infrastructure meets African optimism.",
+      "bestFor": "Balanced institutional credibility across communities, enterprise businesses, DFIs, and regulators.",
+      "tokens": {
+        "primary": "#092B55",
+        "accent": "#FFB800",
+        "support": "#0E9F6E",
+        "softBg": "#F6F8FB",
+        "surface": "#FFFFFF",
+        "ink": "#152238",
+        "muted": "#687386",
+        "border": "#DCE3EE",
+        "accentOnLightInk": "#8A5A00",
+        "accentTextOnAccent": "#092B55"
+      }
+    },
+    {
+      "id": "savanna-emerald",
+      "number": "02",
+      "name": "Savanna Emerald & Sun",
+      "tag": "Modern Climate-Tech",
+      "positioning": "Contemporary climate-tech and agricultural vitality — distinguishes KINETRA from conventional blue-and-yellow utility brands.",
+      "bestFor": "Leading with sustainable agriculture, cold-chain hubs, climate resilience, and next-gen clean energy.",
+      "tokens": {
+        "primary": "#0B2E26",
+        "accent": "#F5A623",
+        "support": "#10B981",
+        "softBg": "#F7F8F5",
+        "surface": "#FFFFFF",
+        "ink": "#11221E",
+        "muted": "#5F6F6A",
+        "border": "#DCE4DF",
+        "accentOnLightInk": "#8A5500",
+        "accentTextOnAccent": "#0B2E26"
+      }
+    },
+    {
+      "id": "obsidian-copper",
+      "number": "03",
+      "name": "Obsidian & Helios Copper",
+      "tag": "Hardware Prestige",
+      "positioning": "Industrial precision, smart-grid engineering rigour, and Apple-grade hardware polish tailored to DFIs and institutional partners.",
+      "bestFor": "Positioning KINETRA as an advanced smart-grid and digital infrastructure technology leader.",
+      "tokens": {
+        "primary": "#0B1320",
+        "accent": "#E87A24",
+        "support": "#FFB800",
+        "softBg": "#F5F6F8",
+        "surface": "#FFFFFF",
+        "ink": "#111827",
+        "muted": "#64748B",
+        "border": "#DFE3EA",
+        "accentOnLightInk": "#B25109",
+        "accentTextOnAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "atlas-indigo",
+      "number": "04",
+      "name": "Atlas Indigo & Sunburst",
+      "tag": "Digital Clarity",
+      "positioning": "Crisp enterprise software and intelligent grid operations — especially sharp for smart metering and telemetry interfaces.",
+      "bestFor": "Highlighting KINETRA Intelligence, prepaid USSD/digital billing, and Stripe-like enterprise polish.",
+      "tokens": {
+        "primary": "#0C1938",
+        "accent": "#F5B700",
+        "support": "#1E56F0",
+        "softBg": "#F6F8FC",
+        "surface": "#FFFFFF",
+        "ink": "#101828",
+        "muted": "#667085",
+        "border": "#DCE3F1",
+        "accentOnLightInk": "#1E56F0",
+        "accentTextOnAccent": "#0C1938"
+      }
+    },
+    {
+      "id": "midnight-petrol",
+      "number": "05",
+      "name": "Midnight Petrol & Savanna Gold",
+      "tag": "Pan-African Luxury",
+      "positioning": "Unmistakably African, elevated, warm, and architectural — zero NGO cliches, built for a 50-year pan-African infrastructure leader.",
+      "bestFor": "Creating an iconic, memorable identity across Nigeria and future African markets without looking generic.",
+      "tokens": {
+        "primary": "#082A33",
+        "accent": "#F4A900",
+        "support": "#C85A32",
+        "softBg": "#F9F7F4",
+        "surface": "#FFFFFF",
+        "ink": "#142328",
+        "muted": "#5E6E73",
+        "border": "#E4DFD7",
+        "accentOnLightInk": "#A34220",
+        "accentTextOnAccent": "#082A33"
+      }
+    }
+  ]
+}

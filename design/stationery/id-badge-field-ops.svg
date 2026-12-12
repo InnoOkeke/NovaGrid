@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 860" width="54mm" height="86mm" role="img" aria-label="KINETRA Field Operations ID Badge">
+  <title>KINETRA ENERGY SOLUTIONS LIMITED — Field Operations ID Badge (54mm x 86mm)</title>
+  <rect x="0" y="0" width="540" height="860" rx="28" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="2" />
+  <path d="M0 28 C0 12.5 12.5 0 28 0 H512 C527.5 0 540 12.5 540 28 V248 H0 Z" fill="#092B55" />
+  <rect x="210" y="28" width="120" height="22" rx="11" fill="#F6F8FB" stroke="#687386" stroke-width="1.5" stroke-opacity="0.4" />
+
+  <g transform="translate(116, 86)">
+    <g transform="scale(0.95)">
+      <g stroke="#FFB800" stroke-width="2.4" stroke-linecap="round">
+        <line x1="22.67" y1="14" x2="22.67" y2="7" />
+        <line x1="32" y1="14" x2="32" y2="5" />
+        <line x1="41.33" y1="14" x2="41.33" y2="7" />
+        <line x1="22.67" y1="50" x2="22.67" y2="57" />
+        <line x1="32" y1="50" x2="32" y2="59" />
+        <line x1="41.33" y1="50" x2="41.33" y2="57" />
+        <line x1="14" y1="22.67" x2="7" y2="22.67" />
+        <line x1="14" y1="32" x2="5" y2="32" />
+        <line x1="14" y1="41.33" x2="7" y2="41.33" />
+        <line x1="50" y1="22.67" x2="57" y2="22.67" />
+        <line x1="50" y1="32" x2="59" y2="32" />
+        <line x1="50" y1="41.33" x2="57" y2="41.33" />
+      </g>
+      <g stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <rect x="18" y="18" width="28" height="28" rx="3" />
+        <line x1="27.33" y1="18" x2="27.33" y2="46" />
+        <line x1="36.67" y1="18" x2="36.67" y2="46" />
+        <line x1="18" y1="27.33" x2="46" y2="27.33" />
+        <line x1="18" y1="36.67" x2="46" y2="36.67" />
+      </g>
+      <rect x="29.5" y="29.5" width="5" height="5" rx="1" fill="#FFB800" />
+    </g>
+    <text x="76" y="34" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="4.5">KINETRA</text>
+    <text x="77" y="52" fill="#FFB800" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.2">ENERGY SOLUTIONS</text>
+  </g>
+
+  <rect x="150" y="180" width="240" height="36" rx="18" fill="#FFB800" />
+  <text x="270" y="203" text-anchor="middle" fill="#092B55" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">FIELD OPERATIONS</text>
+
+  <circle cx="270" cy="396" r="106" fill="#F6F8FB" stroke="#FFB800" stroke-width="5" />
+  <circle cx="270" cy="374" r="34" fill="#DCE3EE" />
+  <path d="M204 456 C214 422 326 422 336 456" fill="#DCE3EE" />
+
+  <text x="270" y="564" text-anchor="middle" fill="#152238" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700">[Technician Name]</text>
+  <text x="270" y="602" text-anchor="middle" fill="#092B55" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">[Local Energy Technician]</text>
+  <text x="270" y="634" text-anchor="middle" fill="#687386" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14">KINETRA ENERGY SOLUTIONS LIMITED</text>
+
+  <rect x="64" y="676" width="412" height="84" rx="12" fill="#F6F8FB" stroke="#DCE3EE" stroke-width="1.5" />
+  <text x="92" y="710" fill="#687386" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">REGION / HUB</text>
+  <text x="92" y="738" fill="#152238" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">[Assigned Community Hub]</text>
+  <text x="448" y="710" text-anchor="end" fill="#687386" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">ID CODE</text>
+  <text x="448" y="738" text-anchor="end" fill="#092B55" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">[KT-OPS-000]</text>
+
+  <path d="M0 822 H540 V832 C540 847.5 527.5 860 512 860 H28 C12.5 860 0 847.5 0 832 Z" fill="#092B55" />
+  <rect x="0" y="814" width="540" height="8" fill="#FFB800" />
+</svg>

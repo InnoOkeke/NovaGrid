@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KINETRA ENERGY SOLUTIONS LIMITED — Offline Brand &amp; Colour Studio</title>
+  <style>
+    :root {
+      --studio-bg: #F3F5F8;
+      --studio-card: #FFFFFF;
+      --studio-border: #DCE3EE;
+      --studio-ink: #152238;
+      --studio-muted: #687386;
+      --studio-primary: #092B55;
+      --studio-secondary: #EEF2F7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0;
+      background: var(--studio-bg);
+      color: var(--studio-ink);
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      font-size: 14px; line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 1140px; margin: 0 auto; padding: 24px 16px 48px; display: flex; flex-direction: column; gap: 20px; }
+    .card { background: var(--studio-card); border: 1px solid var(--studio-border); border-radius: 16px; padding: 20px; }
+    .header-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 16px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+    .pill { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--studio-border); background: var(--studio-secondary); color: var(--studio-ink); }
+    .pill-muted { background: transparent; color: var(--studio-muted); font-weight: 500; }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    h2 { margin: 0; font-size: 18px; font-weight: 700; }
+    h3 { margin: 0; font-size: 14px; font-weight: 700; }
+    p { margin: 0; }
+    .subtitle { margin-top: 6px; color: var(--studio-muted); max-width: 680px; }
+    .btn-secondary { border: 1px solid var(--studio-border); background: var(--studio-secondary); color: var(--studio-ink); padding: 9px 14px; border-radius: 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .section-divider { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--studio-border); }
+    .strip-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .strip-label { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--studio-muted); }
+    .palette-strip { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; }
+    .palette-btn { flex-shrink: 0; display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--studio-border); background: #FFFFFF; color: var(--studio-muted); font-size: 12px; font-weight: 600; cursor: pointer; }
+    .palette-btn.active { border-color: var(--studio-primary); background: var(--studio-secondary); color: var(--studio-ink); }
+    .dots { display: inline-flex; align-items: center; }
+    .dot { width: 14px; height: 14px; border-radius: 999px; border: 1.5px solid #FFFFFF; margin-left: -4px; }
+    .dot:first-child { margin-left: 0; }
+    .tabs { display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--studio-border); }
+    .tab-btn { border: none; background: transparent; color: var(--studio-muted); padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .tab-btn.active { background: var(--studio-primary); color: #FFFFFF; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .swatch-card { text-align: left; padding: 0; border: 1px solid var(--studio-border); border-radius: 12px; background: #FFFFFF; overflow: hidden; cursor: pointer; display: flex; flex-direction: column; }
+    .swatch-top { height: 76px; padding: 10px; display: flex; align-items: flex-end; border-bottom: 1px solid rgba(128,128,128,0.16); }
+    .hex-chip { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: rgba(0, 0, 0, 0.45); color: #FFFFFF; }
+    .swatch-body { padding: 12px; display: flex; flex-direction: column; gap: 4px; }
+    .muted-xs { font-size: 12px; color: var(--studio-muted); }
+    .ratio-bar { height: 30px; border-radius: 8px; overflow: hidden; display: flex; border: 1px solid var(--studio-border); font-size: 12px; font-weight: 600; }
+    .ratio-seg { display: flex; align-items: center; justify-content: center; white-space: nowrap; padding: 0 6px; }
+    .wcag-card { border: 1px solid var(--studio-border); border-radius: 12px; padding: 12px; background: #FAFBFD; display: flex; flex-direction: column; gap: 8px; }
+    .wcag-sample { border-radius: 8px; padding: 10px 12px; display: flex; align-items: center; justify-content: space-between; font-size: 12px; font-weight: 700; }
+    .wcag-badge { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; color: #FFFFFF; }
+    .browser-frame { border-radius: 16px; overflow: hidden; box-shadow: 0 12px 32px rgba(9, 43, 85, 0.10); }
+    .site-nav { padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .site-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; font-weight: 500; }
+    .hero-grid { padding: 36px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; align-items: center; }
+    .btn-pill { display: inline-block; padding: 10px 16px; border-radius: 10px; font-size: 12px; font-weight: 700; }
+    .telemetry-box { border-radius: 14px; padding: 16px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.16); display: flex; flex-direction: column; gap: 12px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .kpi-cell { border-radius: 8px; padding: 10px; background: rgba(255, 255, 255, 0.08); }
+    .bars { display: flex; align-items: flex-end; gap: 8px; height: 64px; padding-top: 4px; }
+    .bar-col { flex: 1; height: 100%; display: flex; align-items: flex-end; }
+    .bar-fill { width: 100%; border-radius: 4px 4px 0 0; }
+    .toast { position: fixed; bottom: 16px; right: 16px; padding: 10px 16px; border-radius: 10px; background: #092B55; color: #FFFFFF; font-size: 12px; font-weight: 600; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="card">
+      <div class="header-top">
+        <div>
+          <div class="badges">
+            <span class="pill">Offline Design Studio</span>
+            <span class="pill pill-muted">KINETRA ENERGY SOLUTIONS LIMITED &middot; Gradient-Free</span>
+          </div>
+          <h1>KINETRA Brand &amp; Colour Studio</h1>
+          <p class="subtitle">
+            Standalone interactive studio for <strong>KINETRA ENERGY SOLUTIONS LIMITED</strong>. Switch between all five flat, gradient-free colour directions to inspect contrast, web layouts, and stationery collateral.
+          </p>
+        </div>
+        <button id="compareQuickBtn" type="button" class="btn-secondary">Compare All 5 Side-by-Side</button>
+      </div>
+
+      <div class="section-divider">
+        <div class="strip-head">
+          <span class="strip-label">Select Colour Direction</span>
+          <span id="activePaletteSummary" style="font-size:12px; font-weight:600;"></span>
+        </div>
+        <div id="paletteStrip" class="palette-strip"></div>
+      </div>
+
+      <nav class="tabs" aria-label="Studio sections">
+        <button data-tab="system" type="button" class="tab-btn">1. Colour System &amp; Contrast</button>
+        <button data-tab="web" type="button" class="tab-btn">2. Website &amp; Digital Preview</button>
+        <button data-tab="collateral" type="button" class="tab-btn">3. Brand Collateral Suite</button>
+        <button data-tab="compare" type="button" class="tab-btn">4. Side-by-Side Comparison</button>
+      </nav>
+    </header>
+
+    <main id="studioStage"></main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const PALETTES = [
+      {
+        id: 'sovereign-solar', num: '01', name: 'Sovereign Solar', tag: 'Original Baseline',
+        positioning: 'Institutional authority, clarity, trust, and sunlight warmth — classic international infrastructure meets African optimism.',
+        bestFor: 'Balanced institutional credibility across communities, enterprise businesses, DFIs, and regulators.',
+        primary: '#092B55', accent: '#FFB800', support: '#0E9F6E', softBg: '#F6F8FB',
+        surface: '#FFFFFF', ink: '#152238', muted: '#687386', border: '#DCE3EE',
+        accentOnLightInk: '#8A5A00', accentTextOnAccent: '#092B55',
+        goldNote: 'Solar Gold (#FFB800) achieves crisp contrast on Deep Navy (#092B55); use Deep Navy or warm amber (#8A5A00) for text on white backgrounds.'
+      },
+      {
+        id: 'savanna-emerald', num: '02', name: 'Savanna Emerald & Sun', tag: 'Modern Climate-Tech',
+        positioning: 'Contemporary climate-tech and agricultural vitality — distinguishes KINETRA from conventional blue-and-yellow utility brands.',
+        bestFor: 'Leading with sustainable agriculture, cold-chain hubs, climate resilience, and next-gen clean energy.',
+        primary: '#0B2E26', accent: '#F5A623', support: '#10B981', softBg: '#F7F8F5',
+        surface: '#FFFFFF', ink: '#11221E', muted: '#5F6F6A', border: '#DCE4DF',
+        accentOnLightInk: '#8A5500', accentTextOnAccent: '#0B2E26',
+        goldNote: 'Warm Amber (#F5A623) pops cleanly against Deep Canopy Green (#0B2E26); pair with dark canopy ink or sage on light surfaces.'
+      },
+      {
+        id: 'obsidian-copper', num: '03', name: 'Obsidian & Helios Copper', tag: 'Hardware Prestige',
+        positioning: 'Industrial precision, smart-grid engineering rigour, and Apple-grade hardware polish tailored to DFIs and institutional partners.',
+        bestFor: 'Positioning KINETRA as an advanced smart-grid & digital infrastructure technology leader.',
+        primary: '#0B1320', accent: '#E87A24', support: '#FFB800', softBg: '#F5F6F8',
+        surface: '#FFFFFF', ink: '#111827', muted: '#64748B', border: '#DFE3EA',
+        accentOnLightInk: '#B25109', accentTextOnAccent: '#FFFFFF',
+        goldNote: 'Helios Copper (#E87A24) brings warm hardware precision on Deep Obsidian (#0B1320); use dark copper (#B25109) for light-surface text.'
+      },
+      {
+        id: 'atlas-indigo', num: '04', name: 'Atlas Indigo & Sunburst', tag: 'Digital Clarity',
+        positioning: 'Crisp enterprise software and intelligent grid operations — especially sharp for smart metering and telemetry interfaces.',
+        bestFor: 'Highlighting KINETRA Intelligence, prepaid USSD/digital billing, and Stripe-like enterprise polish.',
+        primary: '#0C1938', accent: '#F5B700', support: '#1E56F0', softBg: '#F6F8FC',
+        surface: '#FFFFFF', ink: '#101828', muted: '#667085', border: '#DCE3F1',
+        accentOnLightInk: '#1E56F0', accentTextOnAccent: '#0C1938',
+        goldNote: 'Signal Blue (#1E56F0) anchors interactive links and light-mode emphasis cleanly, while Sunburst Gold (#F5B700) highlights dark surfaces.'
+      },
+      {
+        id: 'midnight-petrol', num: '05', name: 'Midnight Petrol & Savanna Gold', tag: 'Pan-African Luxury',
+        positioning: 'Unmistakably African, elevated, warm, and architectural — zero NGO cliches, built for a 50-year pan-African infrastructure leader.',
+        bestFor: 'Creating an iconic, memorable identity across Nigeria and future African markets without looking generic.',
+        primary: '#082A33', accent: '#F4A900', support: '#C85A32', softBg: '#F9F7F4',
+        surface: '#FFFFFF', ink: '#142328', muted: '#5E6E73', border: '#E4DFD7',
+        accentOnLightInk: '#A34220', accentTextOnAccent: '#082A33',
+        goldNote: 'Deep Petrol Teal (#082A33) with warm sand (#F9F7F4) feels grounded and architectural; Terracotta (#C85A32) adds disciplined earth warmth.'
+      }
+    ];
+
+    let state = { paletteId: 'sovereign-solar', tab: 'system', telemetryView: 'generation' };
+    const getActivePalette = () => PALETTES.find(p => p.id === state.paletteId) || PALETTES[0];
+
+    function hexToRgb(hex) {
+      const n = parseInt(hex.replace('#', ''), 16);
+      return { r: (n >> 16) & 255, g: (n >> 8) & 255, b: n & 255 };
+    }
+    function luminance(hex) {
+      const { r, g, b } = hexToRgb(hex);
+      const map = [r, g, b].map(v => {
+        const c = v / 255;
+        return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+      });
+      return 0.2126 * map[0] + 0.7152 * map[1] + 0.0722 * map[2];
+    }
+    function contrastRatio(a, b) {
+      const l1 = luminance(a), l2 = luminance(b);
+      return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+    }
+    function wcagBadge(ratio) {
+      if (ratio >= 7) return { label: 'AAA', tone: '#0E9F6E' };
+      if (ratio >= 4.5) return { label: 'AA Pass', tone: '#0E9F6E' };
+      if (ratio >= 3) return { label: 'AA Large', tone: '#D97706' };
+      return { label: 'Avoid Body Text', tone: '#DC2626' };
+    }
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window.__tt);
+      window.__tt = setTimeout(() => { t.style.display = 'none'; }, 1800);
+    }
+    function copyHex(hex) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(hex).then(() => showToast('Copied ' + hex));
+      } else {
+        showToast('HEX: ' + hex);
+      }
+    }
+
+    function sunGridMark(gridCol, rayCol, size = 30) {
+      return `
+        <svg width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <g stroke="${rayCol}" stroke-width="2.4" stroke-linecap="round">
+            <line x1="22.67" y1="14" x2="22.67" y2="7" />
+            <line x1="32" y1="14" x2="32" y2="5" />
+            <line x1="41.33" y1="14" x2="41.33" y2="7" />
+            <line x1="22.67" y1="50" x2="22.67" y2="57" />
+            <line x1="32" y1="50" x2="32" y2="59" />
+            <line x1="41.33" y1="50" x2="41.33" y2="57" />
+            <line x1="14" y1="22.67" x2="7" y2="22.67" />
+            <line x1="14" y1="32" x2="5" y2="32" />
+            <line x1="14" y1="41.33" x2="7" y2="41.33" />
+            <line x1="50" y1="22.67" x2="57" y2="22.67" />
+            <line x1="50" y1="32" x2="59" y2="32" />
+            <line x1="50" y1="41.33" x2="57" y2="41.33" />
+            <line x1="15.5" y1="15.5" x2="11.5" y2="11.5" />
+            <line x1="48.5" y1="15.5" x2="52.5" y2="11.5" />
+            <line x1="15.5" y1="48.5" x2="11.5" y2="52.5" />
+            <line x1="48.5" y1="48.5" x2="52.5" y2="52.5" />
+          </g>
+          <g stroke="${gridCol}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="18" y="18" width="28" height="28" rx="3" />
+            <line x1="27.33" y1="18" x2="27.33" y2="46" />
+            <line x1="36.67" y1="18" x2="36.67" y2="46" />
+            <line x1="18" y1="27.33" x2="46" y2="27.33" />
+            <line x1="18" y1="36.67" x2="46" y2="36.67" />
+          </g>
+          <rect x="29.5" y="29.5" width="5" height="5" rx="1" fill="${rayCol}" />
+        </svg>
+      `;
+    }
+
+    function logoLockup(primary, accent, onDark = false) {
+      const gridCol = onDark ? '#FFFFFF' : primary;
+      const textCol = onDark ? '#FFFFFF' : primary;
+      const subCol = onDark ? accent : '#687386';
+      return `
+        <span style="display:inline-flex; align-items:center; gap:10px;">
+          ${sunGridMark(gridCol, accent, 30)}
+          <span style="display:flex; flex-direction:column; line-height:1.05;">
+            <span style="font-weight:700; letter-spacing:3.2px; font-size:15px; color:${textCol};">KINETRA</span>
+            <span style="font-weight:600; letter-spacing:1.6px; font-size:9px; color:${subCol};">ENERGY SOLUTIONS</span>
+          </span>
+        </span>
+      `;
+    }
+
+    function renderPaletteStrip() {
+      const strip = document.getElementById('paletteStrip');
+      const active = getActivePalette();
+      document.getElementById('activePaletteSummary').textContent = `${active.num} · ${active.name} (${active.tag})`;
+      strip.innerHTML = PALETTES.map(p => `
+        <button type="button" data-select-palette="${p.id}" class="palette-btn ${p.id === state.paletteId ? 'active' : ''}">
+          <span class="dots">
+            <span class="dot" style="background:${p.primary}"></span>
+            <span class="dot" style="background:${p.accent}"></span>
+            <span class="dot" style="background:${p.support}"></span>
+          </span>
+          <span>${p.num}. ${p.name}</span>
+        </button>
+      `).join('');
+      strip.querySelectorAll('[data-select-palette]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.paletteId = btn.getAttribute('data-select-palette');
+          if (state.tab === 'compare') state.tab = 'system';
+          render();
+        });
+      });
+    }
+
+    function renderTabButtons() {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-tab') === state.tab);
+      });
+    }
+
+    function renderSystemTab(p) {
+      const swatches = [
+        { role: 'Primary Brand', hex: p.primary, usage: 'Headers, dark sections, primary CTAs, brand authority' },
+        { role: 'Solar Accent', hex: p.accent, usage: 'Sunlight highlights, active indicators, key metrics on dark surfaces' },
+        { role: 'Supporting Accent', hex: p.support, usage: 'Sustainability & system health signals, clean energy cues' },
+        { role: 'Soft Canvas', hex: p.softBg, usage: 'Alternating editorial sections & breathing whitespace' },
+        { role: 'Pure Surface', hex: p.surface, usage: 'Primary page background, elevated cards, crisp clarity' },
+        { role: 'Dark Ink', hex: p.ink, usage: 'Editorial headlines & high-contrast body typography' },
+        { role: 'Secondary Grey', hex: p.muted, usage: 'Supporting descriptions, citations & metadata labels' }
+      ];
+      const pairs = [
+        { name: 'Dark Ink on White Surface', fg: p.ink, bg: p.surface, context: 'Body copy & headlines' },
+        { name: 'White Text on Primary Brand', fg: '#FFFFFF', bg: p.primary, context: 'Hero headlines & primary buttons' },
+        { name: 'Solar Accent on Primary Brand', fg: p.accent, bg: p.primary, context: 'Dark-surface highlights & eyebrow labels' },
+        { name: 'Primary Brand on Solar Accent', fg: p.accentTextOnAccent, bg: p.accent, context: 'High-priority accent CTA button labels' },
+        { name: 'Secondary Grey on Soft Canvas', fg: p.muted, bg: p.softBg, context: 'Captions & metadata on alternating bands' },
+        { name: 'Raw Solar Accent on White', fg: p.accent, bg: p.surface, context: 'Avoid for small text — use dark ink or amber instead' }
+      ];
+      return `
+        <section class="card" style="display:flex; flex-direction:column; gap:22px;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; padding-bottom:16px; border-bottom:1px solid var(--studio-border);">
+            <div style="max-width:650px; display:flex; flex-direction:column; gap:6px;">
+              <div class="badges" style="margin:0;">
+                <span class="pill" style="background:${p.primary}; color:#FFFFFF; border-color:${p.primary};">Direction ${p.num}</span>
+                <span class="pill" style="background:${p.softBg}; color:${p.ink}; border-color:${p.border};">${p.tag}</span>
+              </div>
+              <h2>${p.name}</h2>
+              <p class="muted-xs" style="font-size:14px;">${p.positioning}</p>
+            </div>
+            <div style="background:#FAFBFD; border:1px solid var(--studio-border); border-radius:12px; padding:14px; max-width:340px;">
+              <div style="font-size:12px; font-weight:700; margin-bottom:4px;">Strategic Fit</div>
+              <p class="muted-xs">${p.bestFor}</p>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <h3>Palette Architecture (click any swatch to copy HEX)</h3>
+              <span class="muted-xs">7 calibrated flat colour tokens</span>
+            </div>
+            <div class="grid-4">
+              ${swatches.map(s => `
+                <button type="button" class="swatch-card" data-copy-hex="${s.hex}">
+                  <div class="swatch-top" style="background:${s.hex};">
+                    <span class="hex-chip">${s.hex}</span>
+                  </div>
+                  <div class="swatch-body">
+                    <span style="font-size:12px; font-weight:700; color:var(--studio-ink);">${s.role}</span>
+                    <span class="muted-xs">${s.usage}</span>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div style="border:1px solid var(--studio-border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:10px;">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h3>Apple-Style Restraint Ratio (60 / 30 / 10)</h3>
+                <span class="muted-xs">Recommended balance</span>
+              </div>
+              <div class="ratio-bar">
+                <div class="ratio-seg" style="width:60%; background:${p.surface}; color:${p.ink};">60% Neutral</div>
+                <div class="ratio-seg" style="width:30%; background:${p.primary}; color:#FFFFFF;">30% Primary</div>
+                <div class="ratio-seg" style="width:10%; background:${p.accent}; color:${p.accentTextOnAccent};">10%</div>
+              </div>
+              <p class="muted-xs">${p.goldNote}</p>
+            </div>
+            <div style="border:1px solid var(--studio-border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:10px;">
+              <h3>Editorial Typography Specimen</h3>
+              <div style="background:${p.surface}; border:1px solid ${p.border}; border-radius:10px; padding:14px;">
+                <div style="font-size:12px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:${p.accentOnLightInk};">KINETRA ENERGY SOLUTIONS LIMITED</div>
+                <div style="font-size:18px; font-weight:700; color:${p.ink}; margin:4px 0;">Powering Communities. Creating Opportunities.</div>
+                <p style="font-size:12px; color:${p.muted};">Reliable electricity should not depend on geography. Building clean, scalable energy infrastructure across rural Nigeria.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <h3>Live WCAG 2.1 Contrast Verification</h3>
+              <span class="muted-xs">Computed mathematically from HEX values</span>
+            </div>
+            <div class="grid-3">
+              ${pairs.map(pair => {
+                const ratio = contrastRatio(pair.fg, pair.bg);
+                const badge = wcagBadge(ratio);
+                return `
+                  <div class="wcag-card">
+                    <div class="wcag-sample" style="background:${pair.bg}; color:${pair.fg}; border:1px solid ${p.border};">
+                      <span>Aa Sample Text</span>
+                      <span style="font-family:monospace;">${ratio.toFixed(2)}:1</span>
+                    </div>
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                      <span style="font-size:12px; font-weight:700;">${pair.name}</span>
+                      <span class="wcag-badge" style="background:${badge.tone};">${badge.label}</span>
+                    </div>
+                    <p class="muted-xs">${pair.context}</p>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderWebPreviewTab(p) {
+      const t = {
+        generation: { title: '24-Hour Solar Output & Demand Profile', k1L: 'Daily Yield', k1V: '384 kWh', k2L: 'Storage', k2V: '86% SoC', k3L: 'Productive', k3V: '62%', bars: [22, 48, 76, 94, 88, 65, 40] },
+        storage: { title: 'Battery & Inverter Health', k1L: 'Bank Temp', k1V: '26.8 °C', k2L: 'Efficiency', k2V: '96.4%', k3L: 'Autonomy', k3V: '19.5 hrs', bars: [88, 86, 84, 85, 89, 91, 90] },
+        revenue: { title: 'Subscription & Smart Metering Mix', k1L: 'Smart Meters', k1V: 'Active', k2L: 'USSD Ready', k2V: 'Supported', k3L: 'Alert Target', k3V: '< 60s', bars: [42, 55, 63, 70, 74, 80, 85] }
+      }[state.telemetryView];
+
+      return `
+        <section class="card" style="display:flex; flex-direction:column; gap:18px;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; padding-bottom:12px; border-bottom:1px solid var(--studio-border);">
+            <div>
+              <h2>Live Website &amp; Digital Experience Preview</h2>
+              <p class="muted-xs">Flat, gradient-free preview rendered with Direction ${p.num} (${p.name}) tokens.</p>
+            </div>
+            <span class="pill">KINETRA Digital Architecture</span>
+          </div>
+
+          <div class="browser-frame" style="background:${p.surface}; border:1px solid ${p.border}; color:${p.ink};">
+            <div class="site-nav" style="background:${p.surface}; border-bottom:1px solid ${p.border};">
+              ${logoLockup(p.primary, p.accent, false)}
+              <div class="site-links" style="color:${p.muted};">
+                <span style="color:${p.primary}; font-weight:700;">Home</span>
+                <span>About Us</span><span>Solutions</span><span>Our Impact</span><span>Technology</span><span>Contact</span>
+              </div>
+              <span class="btn-pill" style="background:${p.primary}; color:#FFFFFF;">Partner With Us</span>
+            </div>
+
+            <div class="hero-grid" style="background:${p.primary}; color:#FFFFFF;">
+              <div style="display:flex; flex-direction:column; gap:14px;">
+                <span class="pill" style="align-self:flex-start; background:rgba(255,255,255,0.10); color:${p.accent}; border-color:rgba(255,255,255,0.18);">
+                  KINETRA ENERGY SOLUTIONS LIMITED &middot; Nigeria
+                </span>
+                <div style="font-size:30px; font-weight:700; line-height:1.15; letter-spacing:-0.02em;">
+                  Powering Communities.<br />Creating Opportunities.
+                </div>
+                <p style="font-size:14px; color:rgba(255,255,255,0.82); max-width:520px;">
+                  Bringing reliable, affordable and sustainable energy to underserved communities and businesses across Nigeria — transforming electricity into an engine of local growth.
+                </p>
+                <div style="display:flex; flex-wrap:wrap; gap:10px; padding-top:4px;">
+                  <span class="btn-pill" style="background:${p.accent}; color:${p.accentTextOnAccent};">Explore Our Solutions</span>
+                  <span class="btn-pill" style="border:1px solid rgba(255,255,255,0.32); color:#FFFFFF;">Partner With KINETRA</span>
+                </div>
+              </div>
+
+              <div class="telemetry-box">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+                  <span style="font-size:12px; font-weight:700;">KINETRA Intelligence</span>
+                  <span class="pill" style="background:${p.accent}; color:${p.accentTextOnAccent}; border:none;">Product Preview</span>
+                </div>
+                <div style="display:flex; gap:6px;">
+                  ${['generation', 'storage', 'revenue'].map(v => `
+                    <button type="button" data-telemetry="${v}"
+                      style="border:none; padding:5px 10px; border-radius:6px; font-size:12px; font-weight:600; cursor:pointer; ${
+                        state.telemetryView === v
+                          ? `background:#FFFFFF; color:${p.primary};`
+                          : `background:rgba(255,255,255,0.10); color:rgba(255,255,255,0.82);`
+                      }">${v === 'generation' ? 'Generation' : v === 'storage' ? 'Battery' : 'Metering'}</button>
+                  `).join('')}
+                </div>
+                <div style="font-size:12px; color:rgba(255,255,255,0.78);">${t.title}</div>
+                <div class="kpi-grid">
+                  <div class="kpi-cell"><div style="font-size:12px; color:rgba(255,255,255,0.68);">${t.k1L}</div><div style="font-size:14px; font-weight:700;">${t.k1V}</div></div>
+                  <div class="kpi-cell"><div style="font-size:12px; color:rgba(255,255,255,0.68);">${t.k2L}</div><div style="font-size:14px; font-weight:700; color:${p.accent};">${t.k2V}</div></div>
+                  <div class="kpi-cell"><div style="font-size:12px; color:rgba(255,255,255,0.68);">${t.k3L}</div><div style="font-size:14px; font-weight:700;">${t.k3V}</div></div>
+                </div>
+                <div class="bars">
+                  ${t.bars.map((val, i) => `
+                    <div class="bar-col">
+                      <div class="bar-fill" style="height:${val}%; background:${i === 3 ? p.accent : p.support};"></div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+
+            <div style="background:${p.softBg}; padding:24px;">
+              <div style="margin-bottom:14px;">
+                <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:${p.accentOnLightInk};">The KINETRA Ecosystem</div>
+                <div style="font-size:18px; font-weight:700; color:${p.ink};">More Than Electricity. A Foundation for Growth.</div>
+              </div>
+              <div class="grid-3">
+                <div style="background:${p.surface}; border:1px solid ${p.border}; border-radius:12px; padding:16px;">
+                  <span class="pill" style="background:${p.softBg}; color:${p.primary}; border-color:${p.border}; margin-bottom:8px;">01 &middot; Communities</span>
+                  <div style="font-size:14px; font-weight:700; margin-bottom:4px;">Solar Mini-Grids</div>
+                  <p style="font-size:12px; color:${p.muted};">Reliable household electrification, street lighting, and institutional power for growing settlements.</p>
+                </div>
+                <div style="background:${p.surface}; border:1px solid ${p.border}; border-radius:12px; padding:16px;">
+                  <span class="pill" style="background:${p.softBg}; color:${p.primary}; border-color:${p.border}; margin-bottom:8px;">02 &middot; Business</span>
+                  <div style="font-size:14px; font-weight:700; margin-bottom:4px;">Productive Enterprise Power</div>
+                  <p style="font-size:12px; color:${p.muted};">Helping shops, workshops, and cold-chain operators move away from costly fuel generators.</p>
+                </div>
+                <div style="background:${p.surface}; border:1px solid ${p.border}; border-radius:12px; padding:16px;">
+                  <span class="pill" style="background:${p.softBg}; color:${p.primary}; border-color:${p.border}; margin-bottom:8px;">03 &middot; Agriculture</span>
+                  <div style="font-size:14px; font-weight:700; margin-bottom:4px;">Solar Agricultural Hubs</div>
+                  <p style="font-size:12px; color:${p.muted};">Pay-as-you-use irrigation, cold storage, grain milling, and cassava or rice processing.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderCollateralTab(p) {
+      return `
+        <section class="card" style="display:flex; flex-direction:column; gap:18px;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; padding-bottom:12px; border-bottom:1px solid var(--studio-border);">
+            <div>
+              <h2>Brand Collateral &amp; Real-World Identity Suite</h2>
+              <p class="muted-xs">How Direction ${p.num} (${p.name}) applies to KINETRA ENERGY SOLUTIONS LIMITED stationery, badges, signage, and pitch decks.</p>
+            </div>
+            <span class="muted-xs">Gradient-free flat surfaces &middot; Zero fabricated contact details</span>
+          </div>
+
+          <div class="grid-2">
+            <div style="border:1px solid var(--studio-border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:12px;">
+              <h3>Executive Business Card (Front &amp; Back)</h3>
+              <div class="grid-2" style="grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));">
+                <div style="background:${p.primary}; color:#FFFFFF; border-radius:12px; padding:16px; min-height:145px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <div>${logoLockup(p.primary, p.accent, true)}</div>
+                  <div>
+                    <div style="width:40px; height:2px; background:${p.accent}; margin-bottom:6px;"></div>
+                    <div style="font-size:12px; color:rgba(255,255,255,0.85);">Powering Communities. Creating Opportunities.</div>
+                  </div>
+                </div>
+                <div style="background:${p.surface}; border:1px solid ${p.border}; color:${p.ink}; border-radius:12px; padding:16px; min-height:145px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <div>
+                    <div style="font-size:14px; font-weight:700;">Infrastructure &amp; Partnerships</div>
+                    <div style="font-size:12px; font-weight:600; color:${p.accentOnLightInk};">KINETRA ENERGY SOLUTIONS LIMITED</div>
+                  </div>
+                  <div style="border-top:1px solid ${p.border}; padding-top:8px; font-size:12px; color:${p.muted};">
+                    <div>Nigeria Rural Energy Ecosystem</div>
+                    <div>[Official Contact Pending]</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="border:1px solid var(--studio-border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:12px;">
+              <h3>Field Technician ID &amp; Polo Chest Mark</h3>
+              <div class="grid-2" style="grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));">
+                <div style="background:${p.surface}; border:1px solid ${p.border}; border-radius:12px; overflow:hidden; min-height:145px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <div style="background:${p.primary}; color:#FFFFFF; padding:10px 14px; display:flex; justify-content:space-between; align-items:center;">
+                    <span style="font-size:12px; font-weight:700; letter-spacing:2px;">KINETRA</span>
+                    <span style="font-size:12px; font-weight:700; padding:2px 8px; border-radius:6px; background:${p.accent}; color:${p.accentTextOnAccent};">FIELD OPS</span>
+                  </div>
+                  <div style="padding:14px; display:flex; align-items:center; gap:10px;">
+                    <div style="width:40px; height:40px; border-radius:999px; background:${p.softBg}; color:${p.primary}; border:2px solid ${p.accent}; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700;">TECH</div>
+                    <div>
+                      <div style="font-size:12px; font-weight:700; color:${p.ink};">Local Energy Technician</div>
+                      <div style="font-size:12px; color:${p.muted};">KINETRA ENERGY SOLUTIONS LIMITED</div>
+                    </div>
+                  </div>
+                </div>
+                <div style="background:${p.primary}; color:#FFFFFF; border-radius:12px; padding:16px; min-height:145px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <span style="font-size:12px; color:rgba(255,255,255,0.7);">Apparel Embroidery Preview</span>
+                  <div style="border:1px dashed rgba(255,255,255,0.3); border-radius:8px; padding:10px; text-align:center;">
+                    ${logoLockup(p.primary, p.accent, true)}
+                  </div>
+                  <span style="font-size:12px; color:${p.accent};">High-visibility accent stitching</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="border:1px solid var(--studio-border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:12px;">
+              <h3>Mini-Grid Enclosure Signage</h3>
+              <div style="background:${p.softBg}; border:1px solid ${p.border}; border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:12px;">
+                <div style="background:${p.primary}; color:#FFFFFF; border-radius:10px; padding:14px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+                  <div>
+                    ${logoLockup(p.primary, p.accent, true)}
+                    <div style="font-size:12px; color:rgba(255,255,255,0.78); margin-top:4px;">Modular Solar Mini-Grid &amp; Battery Storage Station</div>
+                  </div>
+                  <span style="padding:6px 10px; border-radius:8px; font-size:12px; font-weight:700; background:${p.accent}; color:${p.accentTextOnAccent};">CLEAN ENERGY</span>
+                </div>
+                <div style="background:${p.surface}; border:1px solid ${p.border}; border-radius:8px; padding:10px 12px; display:flex; justify-content:space-between; align-items:center;">
+                  <span style="font-size:12px; font-weight:600; color:${p.ink};">Smart Meter Interface</span>
+                  <span style="font-size:12px; font-weight:600; color:${p.support};">Prepaid &amp; Telemetry Ready</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="border:1px solid var(--studio-border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:12px;">
+              <h3>Investor &amp; DFI Pitch Deck Cover</h3>
+              <div style="background:${p.primary}; color:#FFFFFF; border-radius:12px; padding:20px; min-height:165px; display:flex; flex-direction:column; justify-content:space-between;">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  ${logoLockup(p.primary, p.accent, true)}
+                  <span class="pill" style="background:rgba(255,255,255,0.1); color:#FFFFFF; border-color:rgba(255,255,255,0.2);">Infrastructure Overview</span>
+                </div>
+                <div style="padding-top:16px;">
+                  <div style="width:48px; height:4px; border-radius:999px; background:${p.accent}; margin-bottom:8px;"></div>
+                  <div style="font-size:18px; font-weight:700;">Powering Communities. Creating Opportunities.</div>
+                  <div style="font-size:12px; color:rgba(255,255,255,0.78); margin-top:4px;">KINETRA ENERGY SOLUTIONS LIMITED &middot; Nigeria</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderComparisonTab() {
+      return `
+        <section class="card" style="display:flex; flex-direction:column; gap:16px;">
+          <div>
+            <h2>All 5 Colour Directions Side-by-Side</h2>
+            <p class="muted-xs">Click any direction card to preview its contrast matrix, website mockup, and KINETRA collateral suite.</p>
+          </div>
+          <div class="grid-3">
+            ${PALETTES.map(p => `
+              <article style="border:2px solid ${p.id === state.paletteId ? 'var(--studio-primary)' : p.border}; border-radius:16px; overflow:hidden; display:flex; flex-direction:column; background:${p.surface}; color:${p.ink};">
+                <div style="background:${p.primary}; color:#FFFFFF; padding:16px; display:flex; flex-direction:column; gap:10px;">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <span style="font-size:12px; font-weight:700; letter-spacing:2.5px;">KINETRA</span>
+                    <span class="pill" style="background:rgba(255,255,255,0.14); color:${p.accent}; border:none;">${p.num} &middot; ${p.tag}</span>
+                  </div>
+                  <div style="font-size:16px; font-weight:700; line-height:1.25;">Powering Communities.<br />Creating Opportunities.</div>
+                  <div style="display:flex; gap:8px;">
+                    <span style="padding:5px 10px; border-radius:8px; font-size:12px; font-weight:700; background:${p.accent}; color:${p.accentTextOnAccent};">Explore Solutions</span>
+                    <span style="padding:5px 10px; border-radius:8px; font-size:12px; font-weight:600; border:1px solid rgba(255,255,255,0.3);">Partner</span>
+                  </div>
+                </div>
+                <div style="background:${p.softBg}; padding:16px; flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
+                  <div style="display:flex; flex-direction:column; gap:8px;">
+                    <div style="display:flex; gap:6px;">
+                      <span style="height:22px; flex:1; border-radius:6px; background:${p.primary};"></span>
+                      <span style="height:22px; flex:1; border-radius:6px; background:${p.accent};"></span>
+                      <span style="height:22px; flex:1; border-radius:6px; background:${p.support};"></span>
+                      <span style="height:22px; flex:1; border-radius:6px; background:${p.surface}; border:1px solid ${p.border};"></span>
+                    </div>
+                    <div style="font-size:14px; font-weight:700;">${p.name}</div>
+                    <p style="font-size:12px; color:${p.muted};">${p.positioning}</p>
+                    <div style="font-size:12px; font-family:monospace;">${p.primary} &middot; ${p.accent} &middot; ${p.support}</div>
+                  </div>
+                  <button type="button" data-activate-palette="${p.id}"
+                    style="width:100%; border:none; border-radius:10px; padding:9px 12px; background:${p.primary}; color:#FFFFFF; font-size:12px; font-weight:600; cursor:pointer;">
+                    ${p.id === state.paletteId ? 'Currently Active — Inspect Web View' : 'Select & Preview Direction'}
+                  </button>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function render() {
+      renderPaletteStrip();
+      renderTabButtons();
+      const p = getActivePalette();
+      const stage = document.getElementById('studioStage');
+      if (state.tab === 'system') stage.innerHTML = renderSystemTab(p);
+      else if (state.tab === 'web') stage.innerHTML = renderWebPreviewTab(p);
+      else if (state.tab === 'collateral') stage.innerHTML = renderCollateralTab(p);
+      else stage.innerHTML = renderComparisonTab();
+
+      stage.querySelectorAll('[data-copy-hex]').forEach(btn => btn.addEventListener('click', () => copyHex(btn.getAttribute('data-copy-hex'))));
+      stage.querySelectorAll('[data-telemetry]').forEach(btn => btn.addEventListener('click', () => { state.telemetryView = btn.getAttribute('data-telemetry'); render(); }));
+      stage.querySelectorAll('[data-activate-palette]').forEach(btn => btn.addEventListener('click', () => { state.paletteId = btn.getAttribute('data-activate-palette'); state.tab = 'web'; render(); }));
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.addEventListener('click', () => { state.tab = btn.getAttribute('data-tab'); render(); }));
+    document.getElementById('compareQuickBtn').addEventListener('click', () => { state.tab = 'compare'; render(); });
+    render();
+  </script>
+</body>
+</html>

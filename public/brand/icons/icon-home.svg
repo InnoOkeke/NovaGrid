@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" role="img" aria-label="KINETRA Home icon">
+  <title>Pillar 04 — KINETRA Home</title>
+  <path d="M7 22L24 9L41 22" stroke="#092B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M11 19V39H37V19" stroke="#092B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="24" cy="33" r="2.2" fill="#FFB800" />
+  <path d="M19.5 29C21 27.5 22.5 26.8 24 26.8C25.5 26.8 27 27.5 28.5 29" stroke="#FFB800" stroke-width="2" stroke-linecap="round" />
+  <path d="M16 25.5C18.3 23.3 21 22.2 24 22.2C27 22.2 29.7 23.3 32 25.5" stroke="#092B55" stroke-width="2" stroke-linecap="round" />
+</svg>

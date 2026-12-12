@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" role="img" aria-label="KINETRA Communities icon">
+  <title>Pillar 01 — KINETRA Communities</title>
+  <polygon points="8,18 22,10 34,16 20,24" stroke="#092B55" stroke-width="2" stroke-linejoin="round" />
+  <line x1="15" y1="14" x2="27" y2="20" stroke="#092B55" stroke-width="2" stroke-linecap="round" />
+  <line x1="14" y1="21" x2="28" y2="13" stroke="#092B55" stroke-width="2" stroke-linecap="round" />
+  <line x1="21" y1="24" x2="21" y2="30" stroke="#092B55" stroke-width="2" stroke-linecap="round" />
+  <circle cx="38" cy="10" r="3" fill="#FFB800" />
+  <path d="M6 31H42" stroke="#FFB800" stroke-width="2" stroke-linecap="round" />
+  <path d="M10 31V41H19V35H10" stroke="#092B55" stroke-width="2" stroke-linejoin="round" />
+  <path d="M9 35L14.5 31L20 35" stroke="#092B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M29 31V41H39V35H29" stroke="#092B55" stroke-width="2" stroke-linejoin="round" />
+  <path d="M28 35L34 31L40 35" stroke="#092B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" role="img" aria-label="KINETRA Business icon">
+  <title>Pillar 02 — KINETRA Business</title>
+  <path d="M7 18L11 10H37L41 18" stroke="#092B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M7 18C7 20.5 9 22 11.5 22C14 22 16 20.5 16 18C16 20.5 18 22 20.5 22C23 22 24 20.5 24 18C24 20.5 25.5 22 28 22C30.5 22 32 20.5 32 18C32 20.5 34 22 36.5 22C39 22 41 20.5 41 18" stroke="#092B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M10 22V39H38V22" stroke="#092B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="6" y1="39" x2="42" y2="39" stroke="#092B55" stroke-width="2" stroke-linecap="round" />
+  <path d="M26 24L20 32H25L22 38L29 30H24L26 24Z" fill="#FFB800" stroke="#FFB800" stroke-width="1.2" stroke-linejoin="round" />
+</svg>

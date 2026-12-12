@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" role="img" aria-label="KINETRA Community Services icon">
+  <title>Pillar 05 — KINETRA Community Services</title>
+  <rect x="9" y="16" width="30" height="24" rx="2" stroke="#092B55" stroke-width="2" stroke-linejoin="round" />
+  <path d="M17 16V10H31V16" stroke="#092B55" stroke-width="2" stroke-linejoin="round" />
+  <line x1="6" y1="40" x2="42" y2="40" stroke="#092B55" stroke-width="2" stroke-linecap="round" />
+  <line x1="24" y1="22" x2="24" y2="32" stroke="#FFB800" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="19" y1="27" x2="29" y2="27" stroke="#FFB800" stroke-width="2.4" stroke-linecap="round" />
+  <circle cx="24" cy="6" r="2" fill="#FFB800" />
+</svg>
