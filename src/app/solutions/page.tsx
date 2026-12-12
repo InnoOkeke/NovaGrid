@@ -29,7 +29,7 @@ export default function SolutionsPage() {
             </Reveal>
             <Reveal delay={0.16}>
               <p className="text-lg leading-relaxed text-slate-200">
-                Each pillar below is engineered as part of one connected infrastructure model—matching reliable solar generation and battery storage with productive economic demand and flexible payment access.
+                Each pillar works as part of one connected power system, matching solar generation and battery storage with local commercial demand and flexible payment options.
               </p>
             </Reveal>
           </div>

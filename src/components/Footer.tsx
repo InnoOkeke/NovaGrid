@@ -106,7 +106,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col gap-4 border-t border-white/15 pt-8 md:flex-row md:items-center md:justify-between">
           <p className="max-w-3xl text-xs leading-relaxed text-slate-300">
-            {COMPANY_LEGAL_NAME} — Building scalable renewable energy infrastructure aligned with Nigeria&apos;s Electricity Act 2023 and applicable NERC &amp; state regulatory frameworks.
+            {COMPANY_LEGAL_NAME} develops solar power infrastructure aligned with Nigeria&apos;s Electricity Act 2023 and applicable NERC and state regulatory frameworks.
           </p>
           <p className="shrink-0 text-xs text-slate-400">
             &copy; {new Date().getFullYear()} {COMPANY_LEGAL_NAME}. Nigeria.

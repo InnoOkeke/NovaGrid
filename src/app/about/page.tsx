@@ -30,7 +30,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={0.16}>
               <p className="text-lg leading-relaxed text-slate-200">
-                Electricity should not be a luxury determined by where someone lives. KINETRA exists to turn reliable, affordable renewable energy into the economic backbone of underserved communities and businesses across Nigeria—and eventually across Africa.
+                Electricity should not depend on where someone lives. KINETRA develops reliable, affordable solar power infrastructure for underserved communities and businesses across Nigeria, with long-term plans to expand across Africa.
               </p>
             </Reveal>
           </div>
@@ -44,10 +44,10 @@ export default function AboutPage() {
             <Reveal className="space-y-5 lg:col-span-6">
               <SectionHeader
                 eyebrow="Why We Exist"
-                title="Bridging Nigeria's Rural Energy & Productivity Gap."
+                title="Closing Nigeria's Rural Power Gap."
               />
               <p className="text-base leading-relaxed text-ink-muted">
-                Across Nigeria, tens of millions of citizens live without access to dependable grid electricity. Even where grid lines exist, frequent outages and voltage instability force rural shops, clinics, schools, and agricultural processors to depend on expensive petrol and diesel generators—or operate without power altogether.
+                Across Nigeria, tens of millions of citizens live without access to dependable grid electricity. Even where grid lines exist, frequent outages and voltage instability force rural shops, clinics, schools, and agricultural processors to depend on expensive petrol and diesel generators, or operate without power.
               </p>
               <p className="text-base leading-relaxed text-ink-muted">
                 {COMPANY_LEGAL_NAME} is not a conventional solar equipment vendor. We are building an integrated energy infrastructure platform uniting solar mini-grids, battery storage, productive agricultural hubs, prepaid subscriptions, local technician networks, and digital grid intelligence.
@@ -134,7 +134,7 @@ export default function AboutPage() {
                 title="Local Empowerment Meets Institutional Discipline."
               />
               <p className="text-base leading-relaxed text-ink-muted">
-                Rural energy infrastructure endures when communities participate in its success. KINETRA is structuring operations around trained local technicians, community energy agents, transparent prepaid metering, and preventive diagnostics—eliminating the maintenance gap that sidelines poorly supported solar projects.
+                Rural power systems stay dependable when communities help run them. KINETRA structures operations around trained local technicians, community energy agents, prepaid smart meters, and preventive maintenance so installations stay online.
               </p>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {DIFFERENTIATORS.map((d) => (

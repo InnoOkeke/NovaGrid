@@ -18,7 +18,6 @@ import {
   SOLUTIONS,
   DIFFERENTIATORS,
   SITE_TAGLINE,
-  COMPANY_LEGAL_NAME,
 } from "@/data/kinetra";
 import { SectionHeader } from "@/components/SectionHeader";
 import {
@@ -73,7 +72,7 @@ export default function HomePage() {
 
   return (
     <>
-      {/* 1. HERO SECTION (Zero gradients — flat solid scrim + parallax photo) */}
+      {/* 1. HERO SECTION (Zero gradients, flat solid scrim + parallax photo) */}
       <section className="relative overflow-hidden bg-navy-deep text-white">
         <HeroParallaxBackdrop
           src="/images/hero-community-solar.jpg"
@@ -83,21 +82,14 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8 lg:py-36">
           <div className="max-w-2xl space-y-6">
             <Reveal delay={0.04}>
-              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-gold backdrop-blur-sm">
-                <span className="h-2 w-2 rounded-full bg-gold" />
-                {COMPANY_LEGAL_NAME} · Nigeria
-              </span>
-            </Reveal>
-
-            <Reveal delay={0.1}>
               <h1 className="font-display text-3xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.08]">
                 {SITE_TAGLINE}
               </h1>
             </Reveal>
 
-            <Reveal delay={0.16}>
+            <Reveal delay={0.1}>
               <p className="text-lg leading-relaxed text-slate-200 sm:text-xl">
-                Bringing reliable, affordable and sustainable energy to underserved communities and businesses across Nigeria — making electricity an economic enabler, not merely a utility.
+                Reliable, affordable solar electricity for underserved communities, farms, and businesses across Nigeria.
               </p>
             </Reveal>
 
@@ -159,7 +151,7 @@ export default function HomePage() {
           <div className="space-y-5">
             <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
               <h3 className="font-display text-xl font-bold text-navy sm:text-2xl">
-                Seven Structural Barriers — And How KINETRA Responds
+                Seven Power Challenges and How KINETRA Responds
               </h3>
               <span className="text-xs font-medium text-ink-muted">
                 Select any barrier to inspect KINETRA&apos;s solution
@@ -247,7 +239,7 @@ export default function HomePage() {
             <SectionHeader
               eyebrow="Productive Energy"
               title="Powering the Businesses That Power Communities."
-              subtitle="Electricity creates lasting transformation when it drives local production—preserving harvests, running workshops, cooling clinics, and increasing household incomes."
+              subtitle="Electricity grows local economies when it runs cold rooms, grain mills, workshops, and clinics."
             />
           </Reveal>
 
@@ -318,7 +310,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. OUR APPROACH — INTERACTIVE 6-STAGE STEPPER */}
+      {/* 5. OUR APPROACH: INTERACTIVE 6-STAGE STEPPER */}
       <section className="bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
           <Reveal>
@@ -333,7 +325,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. TECHNOLOGY — KINETRA INTELLIGENCE */}
+      {/* 6. TECHNOLOGY: KINETRA INTELLIGENCE */}
       <section className="bg-navy py-20 text-white sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
           <Reveal>
@@ -402,7 +394,7 @@ export default function HomePage() {
                     Designed for Nigeria&apos;s Decentralized Electricity Future
                   </h3>
                   <p className="text-sm leading-relaxed text-ink-muted sm:text-base">
-                    Nigeria&apos;s <strong className="text-ink">Electricity Act 2023</strong> unlocked decentralized state electricity markets and formally strengthened legal pathways for mini-grids and off-grid networks. Alongside NERC mini-grid regulations and Rural Electrification Agency (REA) initiatives such as the World Bank-backed <strong className="text-ink">DARES</strong> programme ($750M IDA credit approved December 2023), the policy foundation for private-led rural energy infrastructure is clearer than ever.
+                    Nigeria&apos;s <strong className="text-ink">Electricity Act 2023</strong> established state electricity markets and formal legal pathways for mini-grids and off-grid networks. Alongside NERC mini-grid regulations and Rural Electrification Agency (REA) programmes such as the World Bank-backed <strong className="text-ink">DARES</strong> initiative ($750M IDA credit approved December 2023), Nigeria now has a clear policy structure for private rural power infrastructure.
                   </p>
                   <p className="text-xs leading-relaxed text-ink-muted">
                     KINETRA ENERGY SOLUTIONS LIMITED is structuring its engineering, safety, and compliance readiness around these national and state frameworks as an independent emerging energy infrastructure company.

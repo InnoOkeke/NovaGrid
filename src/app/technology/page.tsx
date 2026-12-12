@@ -16,7 +16,7 @@ import { IntelligenceDashboardPreview } from "@/components/IntelligenceDashboard
 import { ArchitectureFlow } from "@/components/ArchitectureFlow";
 
 export const metadata: Metadata = {
-  title: "Technology — KINETRA Intelligence",
+  title: "Technology | KINETRA Intelligence",
   description:
     "Explore KINETRA Intelligence: our digital energy management platform for smart metering, battery diagnostics, predictive maintenance, and scalable mini-grids.",
 };
@@ -26,7 +26,7 @@ export default function TechnologyPage() {
     {
       title: "Smart Metering",
       description:
-        "Granular consumption visibility per household, shop, and agricultural machine—supporting fair, transparent kWh and usage-based billing.",
+        "Clear electricity usage tracking per household, shop, and agricultural machine, supporting fair kWh and pay-as-you-use billing.",
       icon: Gauge,
     },
     {
@@ -44,7 +44,7 @@ export default function TechnologyPage() {
     {
       title: "Energy & Demand Analytics",
       description:
-        "Time-of-day load profiling to match productive machinery—such as irrigation and milling—with peak midday solar availability.",
+        "Time-of-day load profiling to schedule heavy machinery like irrigation and milling during peak midday solar generation.",
       icon: BarChart3,
     },
     {
@@ -56,7 +56,7 @@ export default function TechnologyPage() {
     {
       title: "Flexible Customer Billing",
       description:
-        "Designed for prepaid daily, weekly, and monthly subscriptions—supporting accessible USSD and local payment agents where feasible.",
+        "Built for prepaid daily, weekly, and monthly subscriptions, supporting USSD and local payment agents where available.",
       icon: Smartphone,
     },
     {

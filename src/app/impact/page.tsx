@@ -9,7 +9,7 @@ import { ImpactScenarioExplorer } from "@/components/ImpactScenarioExplorer";
 export const metadata: Metadata = {
   title: "Our Impact",
   description:
-    "How reliable, productive clean electricity can unlock agricultural value, rural enterprise growth, local employment, and community resilience across Nigeria.",
+    "How dependable solar electricity supports agricultural preservation, rural businesses, local technical jobs, and community services across Nigeria.",
 };
 
 export default function ImpactPage() {
@@ -58,7 +58,7 @@ export default function ImpactPage() {
             </Reveal>
             <Reveal delay={0.16}>
               <p className="text-lg leading-relaxed text-slate-200">
-                Clean energy transforms rural communities when it powers businesses, farms, healthcare clinics, and schools—not just light bulbs.
+                Reliable electricity changes rural economies when it powers cold rooms, mills, workshops, clinics, and schools.
               </p>
             </Reveal>
           </div>

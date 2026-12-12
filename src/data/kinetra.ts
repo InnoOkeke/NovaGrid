@@ -100,7 +100,7 @@ export const VERIFIED_STATS: VerifiedStat[] = [
     figure: "85M+",
     label: "People Without Electricity Access",
     detail:
-      "Nigeria carries the largest absolute electricity access deficit globally, leaving tens of millions—especially in rural settlements—outside reliable power.",
+      "Nigeria carries the largest absolute electricity access deficit globally, leaving tens of millions, particularly in rural settlements, without reliable power.",
     source: "World Bank / Tracking SDG7",
     year: "2023",
   },
@@ -138,7 +138,7 @@ export const CHALLENGES: ElectricityChallenge[] = [
     code: "A",
     title: "Lack of Electricity Access",
     summary:
-      "Millions of Nigerians—particularly in rural communities—live far from existing distribution lines or on infrastructure that delivers little dependable power, while individual solar hardware remains unaffordable upfront.",
+      "Millions of Nigerians, particularly in rural communities, live far from existing distribution lines or on infrastructure that delivers little dependable power, while individual solar hardware remains unaffordable upfront.",
     affectedGroups: [
       "Off-grid rural settlements",
       "Peri-urban fringe communities",
@@ -164,7 +164,7 @@ export const CHALLENGES: ElectricityChallenge[] = [
     code: "C",
     title: "Expensive Diesel & Petrol Generators",
     summary:
-      "Small businesses spend heavily on fuel, engine repairs, lubricants, and replacement parts—eroding margins and trapping capital that could otherwise fund business growth.",
+      "Small businesses spend heavily on fuel, engine repairs, lubricants, and replacement parts, cutting into profits and leaving less capital for expansion.",
     affectedGroups: [
       "Cold-drink & retail vendors",
       "Artisans & barbershops",
@@ -197,7 +197,7 @@ export const CHALLENGES: ElectricityChallenge[] = [
       "Seasonal agricultural earners",
     ],
     kinetraResponse:
-      "Design flexible daily, weekly, and monthly subscription and prepaid electricity models—supporting USSD and local payment agents where feasible.",
+      "Offer flexible daily, weekly, and monthly subscription and prepaid electricity plans, with USSD and local payment agent support where practical.",
   },
   {
     code: "F",
@@ -273,7 +273,7 @@ export const SOLUTIONS: EcosystemSolution[] = [
     problem:
       "Rural businesses lose profits to unpredictable fuel prices, noisy petrol/diesel generators, voltage damage, and frequent engine repairs.",
     solution:
-      "Reliable commercial-grade solar and battery power sized around real shop and workshop demand—replacing generator dependence without upfront capital barriers.",
+      "Reliable commercial solar and battery power sized around actual shop and workshop demand, replacing fuel generators without heavy upfront equipment purchases.",
     targetCustomers: [
       "Retail shops & cold-drink vendors",
       "Restaurants & hospitality spots",
@@ -306,7 +306,7 @@ export const SOLUTIONS: EcosystemSolution[] = [
     problem:
       "Lack of electricity forces smallholder farmers to sell perishable crops rapidly at low prices and prevents local value-added processing.",
     solution:
-      "Solar-powered agricultural hubs combining irrigation, cold storage, and agro-processing machinery—accessible on pay-as-you-use service models.",
+      "Solar-powered agricultural hubs combining irrigation, cold storage, and processing machinery offered on pay-as-you-use service terms.",
     targetCustomers: [
       "Agricultural cooperatives",
       "Smallholder & commercial farmers",
@@ -369,7 +369,7 @@ export const SOLUTIONS: EcosystemSolution[] = [
     image: "/images/community-health-clinic.jpg",
     imageAlt: "Modern rural Nigerian healthcare clinic powered by rooftop solar panels",
     problem:
-      "Essential civic services—vaccine refrigeration, maternity lighting, clean water pumping, and digital learning—collapse when power is missing or erratic.",
+      "Essential civic services including vaccine refrigeration, maternity lighting, clean water pumping, and digital learning break down when power is missing or erratic.",
     solution:
       "Dedicated, resilient solar-and-storage systems engineered specifically for public-purpose infrastructure and civic institutions.",
     targetCustomers: [
@@ -437,7 +437,7 @@ export const APPROACH_STEPS: ApproachStep[] = [
     step: "02",
     title: "Assess Electricity Demand",
     description:
-      "Conduct granular load audits covering households, shops, cold storage, milling, and civic infrastructure to avoid under- or over-sizing.",
+      "Conduct detailed site load audits covering households, shops, cold storage, milling, and civic institutions to size systems accurately.",
   },
   {
     step: "03",
@@ -500,7 +500,7 @@ export const DIFFERENTIATORS: Differentiator[] = [
     number: "06",
     title: "Scalable Infrastructure",
     description:
-      "Modular engineering allows generation and storage capacity to expand seamlessly as local economies electrify and grow.",
+      "Modular engineering lets generation and storage capacity expand cleanly as local businesses grow and electricity demand rises.",
   },
 ];
 
@@ -609,8 +609,8 @@ export const CONCEPTUAL_PROFILES: ConceptualProfile[] = [
     generationCurve: [4, 18, 52, 86, 98, 92, 74, 38, 12, 0],
     demandCurve: [24, 28, 44, 62, 71, 68, 76, 84, 58, 32],
     batteryHealthBars: [
-      { label: "Bank A — LFP Core", value: 97, status: "Nominal · 26.8°C" },
-      { label: "Bank B — LFP Core", value: 96, status: "Nominal · 27.1°C" },
+      { label: "Bank A: LFP Core", value: 97, status: "Nominal · 26.8°C" },
+      { label: "Bank B: LFP Core", value: 96, status: "Nominal · 27.1°C" },
       { label: "Inverter Stage 1", value: 98, status: "96.4% Efficiency" },
       { label: "Reserve Autonomy", value: 86, status: "~19.5 hrs buffer" },
     ],
@@ -623,7 +623,7 @@ export const CONCEPTUAL_PROFILES: ConceptualProfile[] = [
       {
         time: "08:15",
         subsystem: "PV Array String 2",
-        note: "Peak irradiance ramp nominal — zero curtailment",
+        note: "Peak irradiance ramp nominal with zero curtailment",
         severity: "nominal",
       },
       {
@@ -672,13 +672,13 @@ export const CONCEPTUAL_PROFILES: ConceptualProfile[] = [
       {
         time: "14:50",
         subsystem: "Mill Phase Balancer",
-        note: "Thermal load sensor advisory — scheduled inspection queued",
+        note: "Thermal load sensor advisory; scheduled inspection queued",
         severity: "advisory",
       },
       {
         time: "18:10",
         subsystem: "Cold Storage Bank",
-        note: "Transitioned seamlessly to battery reserve at sunset",
+        note: "Switched to battery reserve cleanly at sunset",
         severity: "nominal",
       },
     ],

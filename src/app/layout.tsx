@@ -5,11 +5,11 @@ import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "KINETRA ENERGY SOLUTIONS LIMITED — Powering Communities. Creating Opportunities.",
+    default: "KINETRA ENERGY SOLUTIONS LIMITED | Powering Communities. Creating Opportunities.",
     template: "%s | KINETRA ENERGY SOLUTIONS LIMITED",
   },
   description:
-    "KINETRA ENERGY SOLUTIONS LIMITED is building an integrated renewable energy ecosystem for underserved communities and rural businesses across Nigeria — combining solar mini-grids, battery storage, productive agriculture hubs, and smart energy management.",
+    "KINETRA ENERGY SOLUTIONS LIMITED builds solar mini-grids, battery storage, agricultural power hubs, and smart-metered electricity for underserved communities and rural businesses across Nigeria.",
   icons: {
     icon: "/brand/favicon.svg",
   },
